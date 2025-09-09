@@ -1,0 +1,29 @@
+.delete-box {
+    max-width: 600px;
+    margin: 2rem auto;
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+.delete-box p {
+    font-size: 1.1rem;
+}
+.danger {
+    color: #dc3545;
+    font-weight: bold;
+}
+button {
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+.confirm-btn {
+    background-color: #dc3545;
+    color: white;
+}
+.confirm-btn:hover {
+    background-color: #a71d2a;
+}

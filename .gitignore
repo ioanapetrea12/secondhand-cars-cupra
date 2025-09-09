@@ -1,0 +1,16 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Composer (dacă ai, dar aici pare că nu folosești)
+vendor/
+
+# Node (dacă mai adaugi JS cu npm)
+node_modules/
